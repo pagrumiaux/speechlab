@@ -1,3 +1,15 @@
-
 # repertoire (local only)
 .claude/worktrees/
+
+# Python caches and virtualenv
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded datasets and model weights: kept on disk, never committed
+/data/*
+!/data/.gitkeep
+/models/*
+!/models/.gitkeep
