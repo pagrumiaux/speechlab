@@ -7,14 +7,16 @@ speechlab is a single Python repo that follows a speech AI curriculum (recogniti
 
 ## Stack
 - Python 3.12+, managed with uv (`uv add`, `uv sync`, `uv run`), src layout, package `speechlab` in `src/speechlab/`.
-- ruff for lint and format; pytest for tests; pyright is planned for type checks.
+- ruff for lint and format; pytest for tests; pyright for type checks.
 - Hugging Face libraries (`datasets`, `transformers`, `huggingface_hub`) come with the first task that needs them.
 - Do not swap uv, the src layout, or the `data/` and `models/` folders without a decision record.
 - No new dependency unless the task names it.
 
 ## Commands
-- Install: `uv sync`
+- Install: `uv sync`; hooks once per clone: `uv run pre-commit install`
 - Test: `uv run pytest`
+- Type check: `uv run pyright`
+- All checks (ruff check, ruff format, pyright; also run by the pre-commit hook): `uv run pre-commit run --all-files`
 - Lint / format: `uv run ruff check` and `uv run ruff format --check` (to apply formatting: `uv run ruff format`)
 - Run locally: not applicable yet; scripts in `scripts/` run with `uv run python scripts/<name>.py`.
 
