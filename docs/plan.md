@@ -48,6 +48,8 @@ Later phases are added with `/compose` before they start.
 - acceptance:
   - no duplicated settings across pyproject.toml and .pre-commit-config.yaml; all existing checks and tests pass unchanged
 - test_first: false
+- dropped: true
+- reason: The phase has no duplication or code to simplify (settings live only in pyproject.toml, src/ holds only empty package files), so the task-runner found nothing to change.
 
 ### P0.D — Docs
 - goal: A README that says what the project is, its layout and how to install, test and lint it, and a CHANGELOG entry for phase 0.
