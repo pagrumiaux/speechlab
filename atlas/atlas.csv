@@ -1,0 +1,23 @@
+MODEL,ORG,MAP_BOX,FAMILY,GEN.,PARAMS (M),STREAMING,FRENCH,LICENSE,URL,KNOWN FOR,FAILS AT,CHECKED
+Whisper large-v3,OpenAI,Tasks > ASR,Encoder-decoder,4,1550,,yes,Apache-2.0,https://huggingface.co/openai/whisper-large-v3,"Robust to accents, noise, technical language, and zero-shot translation.","Hallucinations, low-discovery languages",15/12/2026
+Whisper large-v3-turbo,OpenAI,Tasks > ASR,Encoder-decoder,4,809,,yes,MIT,https://huggingface.co/openai/whisper-large-v3-turbo,Same as Whipser large-v3 with a some pruning to accelerate,Same as Whisper large-v3,15/12/2026
+Parakeet TDT 0.6B v3,NVIDIA,Tasks > ASR,Transducer,3,600,yes,yes,Cc-by-4.0,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3,,,15/12/2026
+Nemotron 3.5 ASR Streaming 0.6B,NVIDIA,Tasks > ASR,Transducer,3,600,yes,yes,Openmdw-1.1,https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b,Native streaming using cache-aware design,,15/12/2026
+Canary-1B-v2,NVIDIA,Tasks > ASR,Encoder-decoder,4,1000,no,yes,Cc-by-4.0,https://huggingface.co/nvidia/canary-1b-v2,,,15/12/2026
+Canary-Qwen-2.5B,NVIDIA,Tasks > ASR,,,,,,,,,,15/12/2026
+Qwen3-ASR-1.7B,Alibaba,Tasks > ASR,"Speech-encoder, LLM decoder",5,1700,yes,yes,Apache-2.0,https://huggingface.co/Qwen/Qwen3-ASR-1.7B,,,15/12/2026
+Qwen3-ASR-0.6B,Alibaba,Tasks > ASR,"Speech-encoder, LLM decoder",5,600,yes,yes,Apache-2.0,https://huggingface.co/Qwen/Qwen3-ASR-0.6B,,,15/12/2026
+Granite Speech,IBM,Tasks > ASR,"Speech-encoder, LLM decoder",5,2000,,yes,Apache-2.0,https://huggingface.co/ibm-granite/granite-speech-5.0-2b,Exists in smaller versions,,15/12/2026
+Voxtral Realtime,Mistral,Tasks > ASR,Delayed stream,6,4000,yes,yes,Apache-2.0,https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602,,,15/12/2026
+Kyutai STT,Kyutai,Tasks > ASR,Delayed stream,6,2600,yes,no,Cc-by-4.0,https://huggingface.co/kyutai/stt-2.6b-en,,,15/12/2026
+Moonshine,Moonshine AI,Tasks > ASR,,,61,,no,MIT,https://huggingface.co/moonshine-ai/moonshine-base,,,15/12/2026
+Cohere Transcribe 2.0,Cohere,Tasks > ASR,Encoder-decoder,4,2000,,yes,Apache-2.0,https://huggingface.co/CohereLabs/cohere-transcribe-2.0,Rarely hallucinate on non-speech audio,No streaming,15/12/2026
+Cohere Transcribe 2.0 Nano,Cohere,Tasks > ASR,Encoder-decoder,4,450,,yes,Apache-2.0,https://huggingface.co/CohereLabs/cohere-transcribe-2.0,,,15/12/2026
+WavLM,Microsoft,Building blocks > SSL encoders,,,,,,,,,,
+LeBenchmark wav2vec 2.0,LeBenchmark consortium,Building blocks > SSL encoders,,,,,,,,,,
+Silero VAD,Silero,Tasks > VAD & turns,,,,,,,,,,
+pyannote community-1,pyannote,Tasks > Speaker,,,,,,,,,,
+CosyVoice 2,Alibaba,Tasks > TTS,,,,,,,,,,
+Kokoro-82M,hexgrad,Tasks > TTS,,,,,,,,,,
+Moshi,Kyutai,Tasks > S2S & duplex,,,,,,,,,,
+Mimi,Kyutai,Building blocks > Codecs & tokens,,,,,,,,,,
