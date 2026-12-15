@@ -1,14 +1,9 @@
 # speechlab — design
 
 ## Goal
-A single Python repo that follows a speech AI curriculum (recognition, generation, agents): dataset downloaders and loaders, downloads of existing models, metrics, benchmarks of speech models, and later a French voice-control ASR for music.
+A single Python repo that follows a speech AI curriculum (recognition, generation, agents): dataset downloaders and loaders, downloads of existing models, metrics, benchmarks of speech models, and a specific deliverable: a French voice-control ASR for music.
 
 Phase 0 only builds the scaffold: package layout, tooling and CI. Features are added phase by phase through `/compose`, as the curriculum needs them.
-
-### Non-goals
-- No feature code in phase 0: no downloader, loader, model or benchmark yet.
-- No deployment, web interface or service.
-- No datasets or model weights in git.
 
 ## Users
 Me, as a learner. Personal project: no licensing or multi-user constraints.
