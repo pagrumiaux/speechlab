@@ -1,12 +1,15 @@
-
 # repertoire (local only)
 .claude/worktrees/
 
-# Project data and weights (see docs/decisions/2026-12-15-data-models-in-project.md)
-/data/
-/models/
+# Python caches and virtualenv
 __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
 .ruff_cache/
+
+# Downloaded datasets and model weights: kept on disk, never committed
+/data/*
+!/data/.gitkeep
+/models/*
+!/models/.gitkeep

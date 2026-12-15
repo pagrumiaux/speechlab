@@ -1,1 +1,1 @@
-"""models helpers for speechlab."""
+"""This subpackage holds model download and model wrappers."""

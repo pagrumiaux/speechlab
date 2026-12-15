@@ -1,1 +1,1 @@
-"""data helpers for speechlab."""
+"""This subpackage holds the dataset downloaders and loaders."""

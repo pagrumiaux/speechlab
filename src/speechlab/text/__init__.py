@@ -1,1 +1,1 @@
-"""text helpers for speechlab."""
+"""This subpackage holds text processing: normalisation and tokenisation."""

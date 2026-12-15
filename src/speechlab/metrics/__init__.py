@@ -1,1 +1,1 @@
-"""metrics helpers for speechlab."""
+"""This subpackage holds the evaluation metrics for speech models."""
